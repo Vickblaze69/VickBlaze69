@@ -1,4 +1,4 @@
-# Hi, I'm Vick Blaze 👋
+# Hi, I'm Victor Dike👋
 
 ### Aspiring Full Stack Developer
 
