@@ -18,4 +18,4 @@ To become a skilled Full Stack Developer and build useful applications that solv
 
 ### Connect With Me
 - GitHub: [@Vickblaze69](https://github.com/Vickblaze69)
-- LinkedIn: Add your LinkedIn link here.
+- LinkedIn: https://www.linkedin.com/in/victordike/
